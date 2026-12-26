@@ -11,7 +11,7 @@ ENTRY = (
 
 
 def main() -> None:
-    # The canopy's alibi must stay a lone sentence inside the character cap.
+    # Keep this soggy confession to a single line that respects the length limit.
     assert ENTRY.endswith(".") and ENTRY.count(".") == 1
     assert len(ENTRY) <= 200 and "\n" not in ENTRY
     os.makedirs("/output", exist_ok=True)
